@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Портфоліо — веброзробник. Приклади робіт, навички та контакти." />
+  <title>Ірина Павлик — Портфоліо</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Хедер / Навігація ===== -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">Ірина<span>.</span></a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link">Головна</a></li>
+        <li><a href="#about" class="nav__link">Про мене</a></li>
+        <li><a href="#projects" class="nav__link">Проєкти</a></li>
+        <li><a href="#skills" class="nav__link">Навички</a></li>
+        <li><a href="#contact" class="nav__link">Контакти</a></li>
+      </ul>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Головний екран ===== -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <p class="hero__hello reveal">Привіт, мене звати</p>
+        <h1 class="hero__title reveal">Ірина Павлик</h1>
+        <h2 class="hero__subtitle reveal">Front-end розробник</h2>
+        <p class="hero__text reveal">
+          Створюю сучасні, швидкі та зручні вебсайти за допомогою
+          HTML, CSS та JavaScript.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#projects" class="btn btn--primary">Мої роботи</a>
+          <a href="#contact" class="btn btn--ghost">Зв'язатися</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Про мене ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">Про мене</h2>
+        <div class="about reveal">
+          <div class="about__avatar">ІП</div>
+          <div class="about__text">
+            <p>
+              Я — початківець веброзробник, який захоплюється створенням
+              красивих та функціональних інтерфейсів. Люблю вчитися новому
+              та втілювати ідеї в реальні проєкти.
+            </p>
+            <p>
+              Володію основами верстки, адаптивного дизайну та інтерактивності.
+              Постійно вдосконалюю свої навички.
+            </p>
+            <a href="#" class="btn btn--primary btn--small">Завантажити резюме</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Проєкти ===== -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal">Мої проєкти</h2>
+        <div class="projects">
+          <article class="card reveal">
+            <div class="card__img" style="--c1:#6366f1;--c2:#8b5cf6;">🛒</div>
+            <div class="card__body">
+              <h3>Інтернет-магазин</h3>
+              <p>Адаптивний магазин з кошиком та фільтрами товарів.</p>
+              <div class="card__tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <a href="#" class="card__link">Переглянути →</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__img" style="--c1:#0ea5e9;--c2:#22d3ee;">📊</div>
+            <div class="card__body">
+              <h3>Дашборд</h3>
+              <p>Панель зі статистикою та інтерактивними графіками.</p>
+              <div class="card__tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <a href="#" class="card__link">Переглянути →</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__img" style="--c1:#f59e0b;--c2:#ef4444;">🍔</div>
+            <div class="card__body">
+              <h3>Лендінг кафе</h3>
+              <p>Односторінковий сайт із меню та формою бронювання.</p>
+              <div class="card__tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <a href="#" class="card__link">Переглянути →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Навички ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal">Навички</h2>
+        <div class="skills reveal">
+          <div class="skill">
+            <div class="skill__top"><span>HTML</span><span>90%</span></div>
+            <div class="skill__bar"><i style="--w:90%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="skill__top"><span>CSS</span><span>85%</span></div>
+            <div class="skill__bar"><i style="--w:85%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="skill__top"><span>JavaScript</span><span>75%</span></div>
+            <div class="skill__bar"><i style="--w:75%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="skill__top"><span>Git / GitHub</span><span>70%</span></div>
+            <div class="skill__bar"><i style="--w:70%"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Контакти ===== -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal">Зв'язатися зі мною</h2>
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="form__row">
+            <input type="text" id="name" placeholder="Ваше ім'я" required />
+            <input type="email" id="email" placeholder="Email" required />
+          </div>
+          <textarea id="message" rows="5" placeholder="Повідомлення" required></textarea>
+          <button type="submit" class="btn btn--primary">Надіслати</button>
+          <p class="form__status" id="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Футер ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Ірина Павлик. Усі права захищено.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Telegram">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Кнопка "вгору" -->
+  <button class="to-top" id="to-top" aria-label="Вгору">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
